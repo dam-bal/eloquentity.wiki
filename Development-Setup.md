@@ -1,5 +1,3 @@
-# Development Setup
-
 ## Installation
 ```sh
 docker compose run --rm composer install
