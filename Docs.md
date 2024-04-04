@@ -10,6 +10,11 @@ public function books(): HasMany
 ```
 
 ```php
+class Book
+{
+    // ...
+}
+
 class Entity
 {
     /** @param Book[] */
