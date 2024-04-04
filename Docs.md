@@ -19,5 +19,10 @@ class Entity
 {
     /** @param Book[] */
     private array $books = [];
+
+    // or
+
+    /** @param CustomCollection<int, Book> */
+    private CustomCollection $books = [];
 }
 ```
